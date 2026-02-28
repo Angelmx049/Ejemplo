@@ -37,4 +37,6 @@ const obtenerDatos = async () => {
 });
 }
 
+
+
 btnSearch.addEventListener("click", obtenerDatos);
